@@ -1,0 +1,27 @@
+/* Hide top menu */
+#MainMenu {
+    visibility: hidden;
+}
+
+/* Hide footer */
+footer {
+    visibility: hidden;
+}
+
+/* Center title */
+h1 {
+    text-align: center;
+}
+
+/* Button styling */
+.stButton > button {
+    border-radius: 15px;
+    font-weight: bold;
+}
+
+
+
+
+
+
+
